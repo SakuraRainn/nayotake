@@ -8,7 +8,7 @@ Status: draft · 2026-12-18
 
 Nayotake is a Galeed guild for Sulam shops, and a public website.
 
-The guild takes its name from なよ竹 in なよ竹のかぐや姫 (*The Tale of the Bamboo Cutter*).
+The guild takes its name from なよ竹のかぐや姫, the princess in *The Tale of the Bamboo Cutter* (竹取物語).
 
 A Sulam seller chooses judges and guilds for each Eravon offer. A seller who names the Nayotake guild agrees that, when a buyer picks it, a judge drawn from the guild rules on that order's dispute, under the guild's covenant and at the guild's quoted fees.
 
