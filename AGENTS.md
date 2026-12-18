@@ -4,7 +4,7 @@ Rules for every agent (and person) that works in this repository.
 
 ## 1. Sources of truth
 
-1. `PROPOSAL.md` says what Shomer promises and why. `DESIGN.md` (once it exists) says how it is built. Code follows DESIGN; DESIGN follows PROPOSAL.
+1. `PROPOSAL.md` says what Nayotake promises and why. `DESIGN.md` (once it exists) says how it is built. Code follows DESIGN; DESIGN follows PROPOSAL.
 2. The [promises](PROPOSAL.md#promises) (S1–S6) are hard limits. A change that would weaken one is never made quietly: stop and ask the user.
 3. Facts about Sulam, Eravon, Galeed and Zikaron come from their own repositories, read at a tagged version (`git -C ../eravon show <tag>:<path>`). Cite the file and the tag. If it was not checked, say so.
 

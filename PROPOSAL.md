@@ -1,4 +1,4 @@
-# Shomer — Project Proposal
+# Nayotake — Project Proposal
 
 English | [中文](PROPOSAL.zh.md)
 
@@ -6,9 +6,11 @@ Status: draft · 2026-12-18
 
 ## Summary
 
-Shomer is a Galeed guild for Sulam shops, and a public website.
+Nayotake is a Galeed guild for Sulam shops, and a public website.
 
-A Sulam seller chooses judges and guilds for each Eravon offer. A seller who names the Shomer guild agrees that, when a buyer picks it, a judge drawn from the guild rules on that order's dispute, under the guild's covenant and at the guild's quoted fees.
+The guild takes its name from なよ竹 in なよ竹のかぐや姫 (*The Tale of the Bamboo Cutter*).
+
+A Sulam seller chooses judges and guilds for each Eravon offer. A seller who names the Nayotake guild agrees that, when a buyer picks it, a judge drawn from the guild rules on that order's dispute, under the guild's covenant and at the guild's quoted fees.
 
 The website lists the shops whose offers name the guild. It shows only what the chain shows: that the offers name the guild, since when, and the guild's fees.
 
@@ -27,7 +29,7 @@ These are hard limits. A change that would weaken one is never made quietly.
 
 | # | Promise | How it can be checked |
 |---|---|---|
-| S1 | A shop is listed when its Eravon offers name the Shomer guild as a judge candidate. Nothing else counts. | The offers on chain. |
+| S1 | A shop is listed when its Eravon offers name the Nayotake guild as a judge candidate. Nothing else counts. | The offers on chain. |
 | S2 | The seller chooses in by naming the guild in their offers, and leaves by publishing offers without it. There is no application and no approval. Orders already paid keep the judges their offers named. | The offers on chain. |
 | S3 | The guild's fees are set only in its Galeed quote and paid by Eravon to the seated judge, outside Sulam's split. The most the guild can be paid from one order, standby fee plus case fee, is under 3% of the order amount: premiumBps + feeBps < 300, feeFixed = 0, feeMin = 0. The 3% is fixed. It does not follow later changes to Sulam's donation share. | The guild's quote. |
 | S4 | The website states only what the chain shows. It never calls a shop "safe", "correct", "conformant" or "no logs". "Conformant" belongs to Sulam's conformance levels ([Sulam: Transparency and conformance (G1)](../sulam/docs/proposal/mechanisms.md#transparency-and-conformance-g1)). | The website's text. |
