@@ -1,0 +1,19 @@
+---
+import Article from '../layouts/Article.astro'
+import Disclosure from '../components/Disclosure.astro'
+import AuditIntro from '../components/AuditIntro.astro'
+import SecondOpinions from '../components/SecondOpinions.astro'
+---
+<Article page="audits">
+  <AuditIntro />
+  <table class="records">
+    <thead><tr><th scope="col" data-zh="机场">Shop</th><th scope="col" data-zh="测试日期">Date tested</th><th scope="col" data-zh="Sulam 等级">Sulam level</th><th scope="col" data-zh="裁定">Ruling</th></tr></thead>
+    <tbody><tr><td colspan="4" data-zh="暂无审核结果">No audit results yet</td></tr></tbody>
+  </table>
+  <Disclosure />
+  <h2 data-zh="如何复核">Repeat an audit</h2>
+  <p data-zh="结果与机场是否列出本行会或向行会付费无关。每项结果都链接到作出裁定的判官签署的裁定。">Whether a shop names or pays the guild has no bearing on its result. Each result links to the deciding judge’s signed ruling.</p>
+  <SecondOpinions>
+    <a href="rulings.html" data-zh="裁定">Rulings</a>
+  </SecondOpinions>
+</Article>

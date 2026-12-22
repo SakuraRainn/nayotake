@@ -1,0 +1,17 @@
+---
+import Article from '../layouts/Article.astro'
+import Disclosure from '../components/Disclosure.astro'
+import GuildPointer from '../components/GuildPointer.astro'
+import AuditIntro from '../components/AuditIntro.astro'
+---
+<Article page="guild">
+  <Disclosure />
+  <h2 data-zh="裁决订单">Judging orders</h2>
+  <p data-zh="Sulam 卖家可以在报价中将柔竹行会列为候选判官。买家付款时若选择本行会，发生争议时将由行会抽出的判官依约法裁决。">A Sulam seller can name Nayotake as a judge candidate in an offer. If the buyer chooses the guild at payment, a judge drawn from the guild decides any dispute under the covenant.</p>
+  <a href="shops.html" data-zh="机场名单">Shop list</a>
+  <GuildPointer />
+  <h2 data-zh="审核规范符合性">Auditing conformance</h2>
+  <AuditIntro />
+  <p data-zh="无论报价中是否列出柔竹行会，行会都可以审核该机场。">The guild can audit any shop, whether or not its offers name Nayotake.</p>
+  <a href="audits.html" data-zh="审核结果">Audit results</a>
+</Article>

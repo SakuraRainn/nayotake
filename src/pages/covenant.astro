@@ -1,0 +1,11 @@
+---
+import Article from '../layouts/Article.astro'
+import { renderCovenant } from '../covenant'
+import english from '../../COVENANT.md?raw'
+import chinese from '../../COVENANT.zh.md?raw'
+---
+<Article page="covenant">
+  <p class="draft" data-zh="草案，尚未发布">Draft, not yet published</p>
+  <div class="translation" lang="en" set:html={await renderCovenant(english)} />
+  <div class="translation" lang="zh" set:html={await renderCovenant(chinese)} />
+</Article>

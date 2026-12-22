@@ -1,0 +1,26 @@
+---
+import Site from './Site.astro'
+import { titles, type Section } from '../navigation'
+
+interface Props {
+  page: Section
+}
+const { page } = Astro.props
+const { en, zh } = titles[page]
+const register = page === 'shops' || page === 'audits'
+---
+<Site page={page}>
+  <article class:list={{ register }}>
+    {register ? (
+      <h1 data-zh={zh}>{en}</h1>
+    ) : (
+      <div class="banner">
+        <slot name="icon"><div class="kicker" lang="ja">なよ竹</div></slot>
+        <h1 data-zh={zh}>{en}</h1>
+      </div>
+    )}
+    <div class="prose">
+      <slot />
+    </div>
+  </article>
+</Site>

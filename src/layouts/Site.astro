@@ -1,0 +1,43 @@
+---
+import Logo from '../components/Logo.astro'
+import LanguageSwitcher from '../components/LanguageSwitcher.astro'
+import { menu, titles, type Page } from '../navigation'
+
+interface Props {
+  page: Page
+}
+const { page } = Astro.props
+const { en, zh } = titles[page]
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <title data-zh={page === 'index' ? zh : zh + ' · 柔竹行会'}>{page === 'index' ? en : en + ' · Nayotake'}</title>
+    <link rel="icon" href="crest.svg" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body id="top" class={page}>
+    <header>
+      <Logo />
+      <nav>
+        {menu.map(item => (
+          <a href={item.page + '.html'} data-zh={item.zh} aria-current={item.page === page ? 'page' : undefined}>
+            {item.en}
+          </a>
+        ))}
+      </nav>
+      <LanguageSwitcher />
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <Logo />
+      <p data-zh="托管在 GitHub Pages。GitHub 会记录访客的 IP 地址。本站自身没有统计分析。">Hosted on GitHub Pages. GitHub logs visitors' IP addresses. This site has no analytics of its own.</p>
+      <a href="#top" data-zh="返回顶部 ↑">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
