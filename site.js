@@ -11,7 +11,8 @@ if (document.body.classList.contains('index')) {
 
 const translations = Array.from(document.querySelectorAll('[data-zh]'), element => ({
   element,
-  english: Array.from(element.childNodes)
+  english: Array.from(element.childNodes),
+  englishHref: element.getAttribute('href')
 }))
 
 function setLanguage(chinese) {
@@ -19,9 +20,10 @@ function setLanguage(chinese) {
   for (const button of languages) {
     button.setAttribute('aria-pressed', button.lang === root.lang)
   }
-  for (const { element, english } of translations) {
+  for (const { element, english, englishHref } of translations) {
     if (chinese) element.textContent = element.dataset.zh
     else element.replaceChildren(...english)
+    if (element.dataset.zhHref) element.href = chinese ? element.dataset.zhHref : englishHref
   }
   for (const link of document.links) {
     if (link.getAttribute('href').startsWith('#') || link.origin !== location.origin) continue

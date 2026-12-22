@@ -49,7 +49,9 @@ details[open] .drop { transform:rotate(180deg) }
 .origin { background:linear-gradient(0deg,#fbfcff,#f5f7fa); text-align:center; padding:70px 18px }
 .origin span { font:500 23px "Noto Serif CJK JP",serif; letter-spacing:.17em; color:#66788f }
 .origin p { font:500 clamp(21px,1.7vw,33px)/1.45 var(--serif); text-wrap:balance; max-width:29em; margin:24px auto 0 }
-footer { font-size:14px; height:92px; border-top:1px solid var(--line) }
+footer { font-size:14px; min-height:92px; height:auto; padding-block:22px; border-top:1px solid var(--line) }
+footer p { margin-right:auto; font-size:13px; color:#526174; text-wrap:pretty }
+footer a { flex:none }
 footer .logo { font-size:18px }
 footer img { max-width:34px }
 
@@ -123,6 +125,8 @@ html[lang=en] .translation[lang=zh],html[lang=zh] .translation[lang=en] { displa
 .translation li table :last-child:is(th,td) { text-align:right }
 
 @media(max-width:1150px) {
+ footer { flex-wrap:wrap; row-gap:14px }
+ footer p { order:1; flex-basis:100% }
  header { gap:2.5vw; font-size:14px }
  nav { gap:2vw }
  .entry { padding:0 1.5vw }
