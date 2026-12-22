@@ -13,7 +13,7 @@ This is the text of the guild's covenant (约法). When published in Galeed it i
 | Acceptance | Accept on draw (`autoAccept`) | A drawn judge is seated at once. The refund window is only 3 days. |
 | Venues | Eravon standard, on Base, OP Mainnet and Ethereum mainnet | Sulam's chains (G4). Sepolia uses a separate test covenant. |
 | Quote token | USDC and USDT on each chain | Sulam shops take one of these (G4). |
-| Standby fee (`premiumBps`) | 50 (0.5%) | Paid on every order with a seated judge. |
+| Standby fee (`premiumBps`) | 50 (0.5%) | Taken from the seller when an order opens. It goes to the judge, except that it returns to the seller when nothing is delivered, the seller refunds before delivery, no judge accepts, or the judge resigns or stays silent. |
 | Case fee (`feeBps`) | 200 (2%) | Paid only when a dispute opens. |
 | `feeFixed`, `feeMin` | 0, 0 | S3. Standby plus case fee stays under 3%. |
 | Ruling window | 48 hours | Long enough to read the case, short enough for the buyer. |
