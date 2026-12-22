@@ -34,7 +34,7 @@ Rules for every agent (and person) that works in this repository.
 2. **No edits to sibling repositories** (`../sulam`, `../eravon`, `../galeed`, `../zikaron`). Report what they need instead. Sulam's needs go to sulam-lead; Galeed questions go to galeed-lead.
 3. **No secrets or personal details** in the repository, logs or messages. No test wallet addresses or test server IPs in docs or code.
 4. **No claim beyond what can be checked** (S4).
-5. **No analytics, no visitor logs, no buyer addresses** (S5).
+5. **No analytics and no buyer addresses** (S5). The host's visitor logs are disclosed, not hidden.
 6. **No new dependency without a reason** stated in the commit, and never an unpinned or "latest" version.
 
 ## 6. Working with other agents

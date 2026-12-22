@@ -35,7 +35,7 @@ These are hard limits. A change that would weaken one is never made quietly.
 | S2 | The seller chooses in by naming the guild in their offers, and leaves by publishing offers without it. There is no application and no approval. Orders already paid keep the judges their offers named. | The offers on chain. |
 | S3 | The guild's fees are set only in its Galeed quote and paid by Eravon to the seated judge, outside Sulam's split. The most the guild can be paid from one order, standby fee plus case fee, is under 3% of the order amount: premiumBps + feeBps < 300, feeFixed = 0, feeMin = 0. The 3% is fixed. It does not follow later changes to Sulam's donation share. | The guild's quote. |
 | S4 | The website states only what the chain and the published reports show. Conformance appears only as Sulam's own level names, each with its date and its published report. It never calls a shop "safe", "trusted" or "official", and never says "no logs": logging is shown only as Sulam's "claimed" or "attested" ([Sulam: Transparency and conformance (G1)](../sulam/docs/proposal/mechanisms.md#transparency-and-conformance-g1)). | The website's text. |
-| S5 | The website has no analytics and no visitor logs, and shows no buyer addresses. | The website's source and its server configuration. |
+| S5 | The website has no analytics and shows no buyer addresses. It is hosted on GitHub Pages, which logs visitors' IP addresses; the website says so. | The website's source. |
 | S6 | The guild's owner runs no proxy shop. | Not checkable from outside; stated. |
 | S7 | An audit result never depends on whether the shop names the guild or pays it. The guild may audit any shop, on request or on its own. The audited shop pays nothing for the audit. Failed results are published like passed ones. | The published results, and the offers on chain. |
 | S8 | Every audit result and deviation ruling is published and signed in Galeed by the judge who decided, in the form under [Conformance](#conformance). It never contains node addresses, subscription links or buyer data. | The published rulings. |
@@ -61,11 +61,11 @@ These are hard limits. A change that would weaken one is never made quietly.
 
 ## The website
 
-- Static. Hosted by the project's owner.
+- Static. Hosted on GitHub Pages from this repository. GitHub logs visitors' IP addresses; the site says so on every page.
 - The homepage introduces the guild and shows the guild pointer once it reads on chain. The guild, the covenant, rulings, judges, the shop list and audit results each have their own page.
 - Shop list (S1): for each shop, that its offers name the guild, since when, and the guild's current fees as read from its quote.
 - Audit results (S7): each result with its date, its level, and its ruling.
-- No analytics, no visitor logs, no buyer addresses (S5).
+- No analytics, no buyer addresses (S5).
 
 ## Open questions
 
