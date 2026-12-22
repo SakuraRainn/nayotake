@@ -1,0 +1,212 @@
+* { box-sizing:border-box }
+:root { --ink:#1a2d46; --faint:#bcc6d3; --line:#d5dbe4; --serif:"Cormorant Garamond",Georgia,"Noto Serif CJK SC",serif; --inset:7.4vw }
+body { margin:0; color:var(--ink); background:white; font:15px/1.55 Inter,Arial,sans-serif }
+h1,p,h2 { margin:0 }
+a { color:inherit; text-decoration:none }
+body { display:flex; flex-direction:column; min-height:100svh }
+main { flex:1 }
+button,summary { cursor:pointer }
+button,summary { padding:0; border:none; background:transparent; font:inherit; color:inherit }
+a:hover,button:hover,summary:hover { color:#436b98 }
+:focus-visible { outline:2px solid #426c95; outline-offset:6px }
+svg { display:block; fill:none; stroke:currentColor; stroke-width:1.45; stroke-linecap:round; stroke-linejoin:round; flex:none }
+header,footer,nav,.logo,summary,.kicker,.entry,.languages { display:flex; align-items:center }
+header,footer { flex-shrink:0; border-bottom:1px solid #d2d8df99; gap:3.9vw; padding:0 5.4vw; height:clamp(75px,6.3vw,110px) }
+.logo { text-transform:uppercase; gap:13px; margin-right:auto; font:600 clamp(19px,1.65vw,30px) var(--serif); letter-spacing:.13em }
+.logo img { height:auto; width:clamp(37px,3.1vw,50px) }
+nav a[aria-current] { text-decoration:underline; text-underline-offset:8px; text-decoration-color:#879ab0 }
+nav { gap:clamp(20px,2.65vw,55px); font-weight:450 }
+.languages { gap:11px; font-size:14px; border-left:1px solid var(--line); padding-left:2.7vw }
+.languages button[aria-pressed=false] { color:#596b7e; font-weight:400 }
+.languages button[aria-pressed=true] { font-weight:650 }
+.languages span { font-style:normal; color:var(--faint) }
+.hero { min-height:clamp(520px,42.5vw,850px); display:grid; align-content:center; padding:3.3vw var(--inset); grid-template-columns:minmax(0,1fr); position:relative; isolation:isolate }
+.hero:before { content:''; position:absolute; inset:0; background:linear-gradient(90deg,#f6f8fcdb,#f5f7fc70 44%,transparent 75%),url(atrium.webp) right top / 100% 100% no-repeat; z-index:-1 }
+.kicker { font:500 clamp(17px,1.33vw,24px) "Noto Serif CJK JP",serif; letter-spacing:.44em; color:#526882; gap:18px; margin-bottom:1.5vw }
+.kicker:after { content:""; margin-left:-.44em; width:55px;height:1px; background:linear-gradient(90deg,#7186a1,transparent) }
+h1 { font:500 clamp(50px,5vw,92px)/1.1 var(--serif); letter-spacing:-.035em }
+h1:lang(zh) { letter-spacing:.08em; line-height:1.2 }
+.hero h1 { font:500 clamp(70px,6.85vw,142px)/.96 var(--serif); letter-spacing:-.051em }
+.tagline { text-wrap:balance; color:#30445d; margin:1.55vw 0 2vw; font-size:clamp(17px,1.32vw,25px); font-weight:400 }
+#pointer { position:relative; width:fit-content; max-width:min(100%,440px) }
+summary { list-style:none }
+#pointer summary { gap:17px; border:1px solid #a7b3c48c; background:#ffffff9c; padding:16px 22px; border-radius:5px; font-size:14px; box-shadow:0 5px 18px #1b2c4606 }
+summary::-webkit-details-marker { display:none }
+summary strong { font-weight:550 }
+summary small { padding-left:17px; border-left:1px solid #b2bfcc; font-size:14px; color:#4e5e73 }
+summary svg:first-child { color:#506886 }
+#pointer p { font-size:15px; background:#fff; width:100%; padding:17px; border-radius:3px; box-shadow:0 7px 20px #182e421c; margin-top:4px }
+details[open] .drop { transform:rotate(180deg) }
+.entries { display:grid; grid-template-columns:repeat(4,1fr); padding:clamp(36px,3.9vw,78px) var(--inset); border-bottom:1px solid var(--line) }
+.entry { text-align:left; padding:0 1.9vw; gap:1vw; position:relative }
+.entry:first-child { padding-left:0 }
+.entry:last-child { padding-right:0 }
+.entry+.entry { border-left:1px solid var(--line) }
+.entry>svg:first-child { width:clamp(36px,3vw,60px); color:#48617c }
+.entry b { font:550 clamp(24px,2vw,42px)/1.1 var(--serif); letter-spacing:-.03em }
+.entry small { display:block; color:#526174; margin-top:6px; font-size:clamp(13px,1vw,18px) }
+.arrow { width:21px; margin-left:auto }
+.origin { background:linear-gradient(0deg,#fbfcff,#f5f7fa); text-align:center; padding:70px 18px }
+.origin span { font:500 23px "Noto Serif CJK JP",serif; letter-spacing:.17em; color:#66788f }
+.origin p { font:500 clamp(21px,1.7vw,33px)/1.45 var(--serif); text-wrap:balance; max-width:29em; margin:24px auto 0 }
+footer { font-size:14px; height:92px; border-top:1px solid var(--line) }
+footer .logo { font-size:18px }
+footer img { max-width:34px }
+
+/* Chinese title and English wordmark */
+.wordmark { display:none }
+:lang(zh) > .wordmark { display:block; font:500 clamp(18px,1.55vw,28px) var(--serif); text-transform:uppercase; letter-spacing:.205em; color:#304763; margin-top:15px }
+.hero h1:lang(zh) { font:500 clamp(62px,5.6vw,104px)/1.2 "Noto Serif CJK SC",serif; letter-spacing:.115em }
+:lang(zh) > .kicker { margin-bottom:1.3vw }
+.tagline:lang(zh) { margin:1.8vw 0 2.25vw; font-size:clamp(16px,1.28vw,22px); letter-spacing:.065em }
+.entry b:lang(zh) { font:500 clamp(22px,1.8vw,34px) "Noto Serif CJK SC",serif; letter-spacing:.065em }
+.entry small:lang(zh) { letter-spacing:.07em }
+.origin p:lang(zh) { font-size:19px; line-height:1.9 }
+
+/* Guild pages */
+.banner {
+  min-height:clamp(270px,25vw,455px);
+  display:grid;
+  align-content:center;
+  justify-items:start;
+  padding:40px var(--inset);
+  background:linear-gradient(90deg,#f8fbffed,#f5f7fc96 47%,transparent 76%),url(atrium.webp) right 18% / cover;
+}
+.banner svg { width:42px; margin-bottom:20px; color:#48617c }
+h2 { font:550 clamp(27px,2.4vw,40px)/1.22 var(--serif); margin:1.35em 0 .55em; text-wrap:pretty }
+h2:lang(zh) { font-size:clamp(23px,2vw,34px); line-height:1.45 }
+code { overflow-wrap:anywhere; font-size:.91em }
+.prose,.register { margin:clamp(36px,4.4vw,84px) var(--inset) }
+.prose { max-width:810px; font-size:clamp(16px,1.2vw,19px); line-height:1.7 }
+.prose:lang(zh) { line-height:1.9 }
+.prose p,.prose li { text-wrap:pretty }
+.prose p+p,.links,.prose > a { margin-top:1em }
+.prose a { color:#2a557d; font-weight:500; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#91a7bd }
+.prose a:hover { color:var(--ink); text-decoration-color:currentColor }
+.prose > a { display:inline-block }
+.links { display:flex; flex-wrap:wrap; gap:12px 28px }
+.prose #pointer { margin-top:28px }
+.disclosure { color:#3f536a; font-size:clamp(14px,1.08vw,18px); line-height:1.6 }
+.prose .disclosure { border-left:2px solid #96a9bf; padding-left:18px; max-width:46em }
+.hero .disclosure { margin-top:clamp(19px,1.8vw,34px); max-width:34em; text-wrap:pretty }
+.hero .disclosure:lang(zh) { max-width:29em; line-height:1.8 }
+dl { display:grid; grid-template-columns:1fr 3fr; margin:1.6em 0; font-size:.95em; border-bottom:1px solid var(--line) }
+dt,dd { padding:14px 0; margin:0; border-top:1px solid var(--line) }
+dt { font-weight:600; padding-right:12px }
+dd { color:#35465b }
+
+/* Public lists */
+.register h1 { font-size:clamp(39px,4vw,72px) }
+.register .prose { margin:22px 0 0; max-width:none }
+.register p { max-width:49em }
+table { width:100%; border-collapse:collapse; text-align:left; font-size:.92em; font-variant-numeric:tabular-nums; margin:1.5em 0 }
+th,td { border-bottom:1px solid var(--line); padding:14px 18px; vertical-align:top }
+th { font-weight:550 }
+thead th { background:#f3f6fa; border-top:1px solid var(--line) }
+td { color:#35465b }
+.records { margin:2em 0; table-layout:fixed }
+.records td[colspan],.empty { padding:clamp(32px,4vw,64px) 0; text-align:center; color:#526174; font:500 clamp(22px,1.9vw,34px)/1.3 var(--serif) }
+.prose .empty { margin:1.5em 0; border-block:1px solid var(--line) }
+
+/* Covenant */
+html[lang=en] .translation[lang=zh],html[lang=zh] .translation[lang=en] { display:none }
+.covenant .prose { max-width:900px }
+.draft { display:inline-block; color:#3e536d; background:#f3f6fa; border:1px solid #c5cfdb; border-radius:4px; padding:5px 12px; margin-bottom:20px; font-size:15px; font-weight:550 }
+.translation p,.translation ol { max-width:46em }
+.translation ol { padding-left:1.4em }
+.translation li+li { margin-top:.75em }
+.translation li::marker { color:#506783 }
+.translation h2 { padding-top:.85em; border-top:1px solid var(--line) }
+.translation h2:first-of-type { border:0; padding:0 }
+.settings th:first-child { width:25% }
+.settings thead th:nth-child(2) { width:31% }
+.translation li table :last-child:is(th,td) { text-align:right }
+
+@media(max-width:1150px) {
+ header { gap:2.5vw; font-size:14px }
+ nav { gap:2vw }
+ .entry { padding:0 1.5vw }
+ .entry small { font-size:13px }
+ .entry>svg:first-child { width:30px }
+ .entry .arrow { display:none }
+}
+@media(max-width:1050px) {
+ th,td { padding-inline:12px }
+ header { font-size:13px }
+ .hero:before { background-size:100% 100%,cover; background-position:center,65% 0 }
+ .hero { padding-block:54px }
+ .hero h1 { font-size:7vw }
+ .tagline { margin:23px 0 30px; max-width:26em }
+ .hero .disclosure { max-width:min(34em,51vw) }
+}
+@media(max-width:960px){
+ header { flex-wrap:wrap; height:auto; padding-block:16px; gap:16px }
+ nav { order:3; width:100%; justify-content:space-between; gap:4px; font-size:14px }
+ .languages { border:none; gap:8px }
+ .entries { grid-template-columns:1fr 1fr; padding-block:10px }
+ .entry,.entry+.entry { border-left:0; gap:16px; padding:22px 0 }
+ .entry:nth-child(odd) { margin-right:4vw }
+ .entry:nth-child(n+3) { border-top:1px solid var(--line) }
+ .entry small { font-size:13px; margin-top:3px }
+ .entry b { font-size:26px }
+ .entry .arrow { display:block }
+}
+@media(max-width:700px) {
+ :root { --inset:6vw }
+ header { padding-inline:var(--inset) }
+ .hero .disclosure,.hero .disclosure:lang(zh) { max-width:34em; margin-top:20px }
+ .hero .tagline { max-width:100% }
+ .entries { grid-template-columns:1fr }
+ .entry:nth-child(odd) { margin:0 }
+ .entry+.entry { border-top:1px solid var(--line) }
+ dl { display:block }
+ dt { padding-bottom:0 }
+ dd { padding-top:3px; border:0 }
+ table { font-size:14px }
+ th,td { padding:12px 8px }
+ .records th { font-size:13px; line-height:1.45 }
+ .settings,.settings tbody { display:block }
+ .settings thead { position:absolute; clip-path:inset(50%); height:1px; overflow:hidden }
+ .settings thead th:nth-child(2) { width:auto }
+ .settings tr { display:grid; gap:4px; padding:15px 0; border-block-start:1px solid var(--line) }
+ .settings th:first-child,.settings td { width:auto; padding:0; border:0 }
+ .settings th:first-child { font-size:16px }
+ .settings td:last-child { color:#506783 }
+ .translation li table { margin-left:-1.5em; width:calc(100% + 1.5em) }
+ .logo { font-size:18px; gap:8px }
+ .logo img { width:33px }
+ .languages { gap:7px }
+ .hero { background:#edf0f5; min-height:0; padding:56vw var(--inset) 42px }
+ .hero:before { background:linear-gradient(transparent 53%,#edf0f5 100%),url(atrium.webp) 94% top / auto 100%; height:70vw }
+ .hero br { display:none }
+ .hero h1 { font-size:10.4vw; line-height:1 }
+ .tagline { margin:17px 0 26px; font-size:clamp(15px,3.7vw,18px) }
+ .kicker { font-size:16px; margin-bottom:14px }
+ :lang(zh) > .kicker { margin-bottom:13px }
+ .hero:lang(zh) { padding-top:54vw }
+ .hero h1:lang(zh) { font-size:12vw }
+ :lang(zh) > .wordmark { font-size:15px; margin-top:11px; letter-spacing:.16em }
+ .tagline:lang(zh) { margin:19px 0 22px; font-size:clamp(13px,3.85vw,17px); letter-spacing:.02em }
+ .entry b:lang(zh) { font-size:21px }
+ .origin p:lang(zh) { font-size:16px }
+ .banner { min-height:235px; background-position:center,62% center }
+ .banner h1 { font-size:clamp(37px,8vw,48px) }
+ .banner svg { width:34px }
+ #pointer summary { font-size:13px; padding:14px 12px; gap:10px; justify-content:center }
+ summary small { padding-left:10px; font-size:13px }
+ summary svg:first-child { width:19px }
+ footer .logo { font-size:15px }
+ footer { font-size:13px }
+ .origin span { font-size:18px }
+}
+@media(max-width:370px){ summary svg:first-child { display:none } #pointer summary { font-size:12px } summary small { font-size:12px } }
+@media(max-width:560px) {
+ header { gap:12px; padding-bottom:10px }
+ nav { display:grid; grid-template-columns:1fr 1fr auto; gap:0 12px }
+ nav a { padding:6px 0 }
+ nav a[aria-current] { text-underline-offset:4px }
+}
+@media(max-width:380px) {
+ .records th { padding-inline:4px; font-size:12px }
+ .languages { padding:0 }
+}
