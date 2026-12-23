@@ -2,7 +2,7 @@
 
 English | [中文](PROPOSAL.zh.md)
 
-Status: draft · 2026-12-22
+Status: draft · 2026-12-23
 
 ## Summary
 
@@ -46,7 +46,8 @@ These are hard limits. A change that would weaken one is never made quietly.
 - **What a deviation is judged against.** Only Sulam's published text: the audit checklist, the changeable settings (`release/changeable.toml`) and the release recorded in Zikaron. Where that text does not settle a case, the ruling says so, and the gap is closed by a public change to Sulam's text, not by the judge's reading of the authors' intent.
 - **How a ruling is published.** As an annotation entry in the deciding judge's own Galeed ledger, signed by that judge and anchored on chain (Galeed v0.1.4, `base/docs/galeed-v1.md` §6.5; command `annotation`). The guild seat signs no ledger entries. Every ruling uses the fixed template in `RULING.md`.
 - **Keys.** The guild's and its judges' keys are never Sulam's release keys.
-- **Cost.** The guild pays for its first audits. How audits are paid for after that is an open question.
+- **Members' shops.** The guild's judges never rule on a shop run by one of its members, in an order case or in an audit.
+- **Cost and frequency.** The guild pays for its first audits. A shop is audited again about once a month. Who pays after the first audits is an open question; it is never the audited shop (S7).
 
 ## Building blocks
 
@@ -62,17 +63,14 @@ These are hard limits. A change that would weaken one is never made quietly.
 ## The website
 
 - Static. Hosted on GitHub Pages from this repository. GitHub logs visitors' IP addresses; the site says so on every page.
+- The chain is read when the site is built, not in the visitor's browser, so visitors contact no blockchain provider. The site is rebuilt daily, and each page shows when the chain was read.
 - The homepage introduces the guild and shows the guild pointer once it reads on chain. The guild, the covenant, rulings, judges, the shop list and audit results each have their own page.
-- Shop list (S1): for each shop, that its offers name the guild, since when, and the guild's current fees as read from its quote.
+- Shop list (S1): a shop is listed when at least one of its offers names the guild. For each shop: since when, which of the offers the site can see name the guild and which don't, and the guild's current fees as read from its quote.
 - Audit results (S7): each result with its date, its level, and its ruling.
 - No analytics, no buyer addresses (S5).
 
 ## Open questions
 
-1. Drafted, not approved: the guild's judges never rule on a shop run by one of its members.
-2. The covenant: which rules the guild judges disputes by. Being drafted in `COVENANT.md`.
-3. How the website finds every offer that names the guild, and on which chains: Base, OP Mainnet, Ethereum mainnet, and Sepolia for tests. Offers are signed off chain. Eravon's board carries listings that sellers choose to post, and the `Opened` event shows orders once they open.
-4. A shop with some offers that name the guild and some that don't: is it listed, and how is that shown?
-5. Where the chain is read: when the site is built, or in the visitor's browser. Reading in the browser sends the visitor's IP to an RPC provider.
-6. How audits are paid for after the first ones, and how often a shop is audited again.
-7. The Chinese name 柔竹 has not been checked in China's trademark register (CNIPA, classes 45, 42, 35).
+1. How the website finds every offer that names the guild, and on which chains: Base, OP Mainnet, Ethereum mainnet, and Sepolia for tests. Offers are signed off chain, so the site sees only two kinds: offers sellers post on Eravon's board (`Posted`, which carries the offer document), and orders once they open under the guild's panel (`PanelFrozen`, which names the guild; Eravon v0.1.5, `base/eravon-standard/src/Eravon.sol`, `EravonBoard.sol`). The `Opened` event also carries the buyer's address, which the site never shows (S5).
+2. Who pays for audits after the first ones.
+3. The Chinese name 柔竹 has not been checked in China's trademark register (CNIPA, classes 45, 42, 35).

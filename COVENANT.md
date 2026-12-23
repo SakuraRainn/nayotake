@@ -2,7 +2,7 @@
 
 English | [中文](COVENANT.zh.md)
 
-Status: draft · 2026-12-22 · not published
+Status: draft · 2026-12-23 · not published
 
 This is the text of the guild's covenant (约法). When published in Galeed it is one text in both languages. The Chinese text decides where the two differ.
 
@@ -60,7 +60,7 @@ Where the terms and this covenant differ, the terms decide, unless they ask the 
 
 ## 5. Conflicts
 
-1. A judge never sits on a case for a shop it runs, works for, or is paid by outside this guild. It resigns, and the resignation term gives the buyer a full refund.
+1. A judge never sits on a case for a shop it runs, works for, or is paid by outside this guild, or for a shop run by another member of this guild. It resigns, and the resignation term gives the buyer a full refund.
 2. A judge never sits on a case where it knows either party in person. It resigns.
 3. Eravon already leaves the seller's and the buyer's keys out of every draw.
 
