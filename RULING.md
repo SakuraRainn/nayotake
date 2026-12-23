@@ -41,6 +41,7 @@ Gaps in Sulam's text: none | <what the text does not settle, and the public chan
 ### Who decided
 Judge: <0x…, Galeed judge seat>
 Verifiers: <0x…, 0x…>
+Judge's ties to the shop's operator: none known | public work only: <what, e.g. issues on Sulam>
 
 ### Notes
 Nayotake is run by SakuraRainn, one of Sulam's authors. This result has no more weight than one from any other guild.
@@ -54,3 +55,4 @@ Anyone can repeat this test from Sulam's checklist. A second opinion from anothe
 3. Use only Sulam's level names. Never write "safe", "trusted", "official" or "no logs".
 4. A failed result is published like a passed one.
 5. A published ruling is never changed. A correction is a new ruling that names the one it corrects.
+6. Under "Who decided", say how the judge knows the shop's operator. A personal tie never appears there: a judge with one does not rule ([Covenant: Conflicts](COVENANT.md#5-conflicts)).

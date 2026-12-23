@@ -61,7 +61,7 @@ Where the terms and this covenant differ, the terms decide, unless they ask the 
 ## 5. Conflicts
 
 1. A judge never sits on a case for a shop it runs, works for, or is paid by outside this guild, or for a shop run by another member of this guild. It resigns, and the resignation term gives the buyer a full refund.
-2. A judge never sits on a case where it knows either party in person. It resigns.
+2. A judge never sits on a case where it has a personal tie to either party: family, friendship, money owed either way, a shared business, or a dispute of its own. Knowing a party only through public work on Sulam or another project is not such a tie; the judge says so in the ruling. Where a tie exists, it resigns.
 3. Eravon already leaves the seller's and the buyer's keys out of every draw.
 
 ## 6. Time and precedent
