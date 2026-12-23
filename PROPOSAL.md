@@ -11,7 +11,7 @@ Nayotake is a Galeed guild for Sulam shops, and a public website. It does two jo
 - **Judging orders.** A Sulam seller chooses judges and guilds for each Eravon offer. A seller who names the Nayotake guild agrees that, when a buyer picks it, a judge drawn from the guild rules on that order's dispute, under the guild's covenant and at the guild's quoted fees.
 - **Auditing conformance.** The guild tests Sulam shops against Sulam's published audit checklist (level 2, "Audited") and rules on deviations. It publishes every result, failed ones included.
 
-Its English name is The Nayotake Guild and its Chinese name is 柔竹行会. The name comes from なよ竹のかぐや姫, the princess in *The Tale of the Bamboo Cutter* (竹取物語).
+Its English name is The Nayotake Guild and its Chinese name is 柔竹行会. The name comes from なよ竹のかぐや姫, the princess in *The Tale of the Bamboo Cutter* (竹取物語). Neither name has been checked in a trademark register.
 
 SakuraRainn, one of Sulam's authors, runs the guild. The website says so on every result page. An audit result counts because anyone can repeat it from Sulam's checklist and the published report, not because of who ran it. Any other guild can test the same shops.
 
@@ -73,4 +73,3 @@ These are hard limits. A change that would weaken one is never made quietly.
 
 1. How the website finds every offer that names the guild, and on which chains: Base, OP Mainnet, Ethereum mainnet, and Sepolia for tests. Offers are signed off chain, so the site sees only two kinds: offers sellers post on Eravon's board (`Posted`, which carries the offer document), and orders once they open under the guild's panel (`PanelFrozen`, which names the guild; Eravon v0.1.5, `base/eravon-standard/src/Eravon.sol`, `EravonBoard.sol`). The `Opened` event also carries the buyer's address, which the site never shows (S5).
 2. Who pays for audits after the first ones.
-3. The Chinese name 柔竹 has not been checked in China's trademark register (CNIPA, classes 45, 42, 35).
